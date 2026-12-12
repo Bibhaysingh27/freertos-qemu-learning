@@ -69,6 +69,20 @@ The objective is to understand not just how to use RTOS APIs, but also what happ
 - Memory fragmentation
 - Block splitting and coalescing
 
+## Development and Debugging Tools
+
+- **GDB Dashboard:** Enhanced GDB interface for inspecting CPU registers, assembly instructions, source code, stack and memory during firmware debugging.
+- **GDB Multiarch:** Debugging ARM Cortex-M4 firmware.
+- **QEMU:** Emulating the ARM Cortex-M4 target for execution and debugging.
+
+### GDB Dashboard Setup (Optional)
+
+GDB Dashboard is an optional visualization interface for GDB. It helps inspect registers, assembly, stack and memory while debugging.
+
+Installation and setup instructions: https://github.com/cyrus-and/gdb-dashboard
+
+The project can also be debugged using standard GDB without GDB Dashboard.
+
 ## Repository Structure
 
 ```text
