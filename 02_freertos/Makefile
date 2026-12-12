@@ -19,7 +19,7 @@ KERNEL_DIR = ../third_party/FreeRTOS-Kernel
 
 SRC = \
     startup.c \
-    isr_task_notification.c \
+    isr_deferred_queue.c \
     $(KERNEL_DIR)/event_groups.c \
     $(KERNEL_DIR)/tasks.c \
     $(KERNEL_DIR)/queue.c \
